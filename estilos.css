@@ -1,56 +1,49 @@
-
-body {
+body{
     font-family: Arial, sans-serif;
     background-color: white;
     margin: 0;
     color: black;
 }
-
-header {
+header{
     background-color: blue;
     color: white;
     padding: 20px;
     text-align: center;
 }
-
-main {
+main{
     width: 80%;
     margin: 20px auto;
 }
-
-.operaciones {
+.operaciones{
     display: flex;
     justify-content: space-around;
     margin-bottom: 20px;
+    gap: 10px;
 }
-
-.operaciones a {
+.operaciones a{
     text-decoration: none;
     color: white;
     background-color: blue;
     padding: 10px 20px;
+    border: 1px solid blue;
     border-radius: 5px;
 }
-
-section {
+section{
     background-color: white;
     padding: 20px;
     margin-bottom: 20px;
-    border: 1px solid gray;
+    border: 1px solid grey;
 }
-
-label {
+label{
     display: block;
     margin-bottom: 10px;
 }
-
-input {
+input{
     width: 97%;
     padding: 10px;
-    margin-bottom: 10px;
+    margin-top: 5px;
 }
-
-button {
+button{
     background-color: blue;
     color: white;
     padding: 10px 15px;
@@ -58,18 +51,78 @@ button {
     margin-top: 10px;
     cursor: pointer;
 }
-
-#contenedor-grafica {
-    width: 97%;
-    height: 300px;
-    border: 1px solid gray;
-    margin-top: 20px;
-    text-align: center;
-}
-
-footer {
+footer{
     text-align: center;
     padding: 15px;
     background-color: blue;
+    font-family: Arial, sans-serif;
     color: white;
+    font-size: 14px;
+}
+#contenedor-grafica {
+    width: 97%;
+    min-height: 300px;
+    border: 1px solid grey;
+    margin-top: 20px;
+    text-align: center;
+    padding: 10px;
+    box-sizing: border-box;
+}
+input[type="Text"], input[type="number"] {
+    width: 97%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+   
+}
+.operaciones form {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    width: 100%;
+}
+.operaciones button {
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    border: 1px solid blue;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.operaciones button:hover {
+    background-color: rgb(3, 3, 102);
+}
+section form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+section input[type="submit"] {
+    background-color: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+    width: auto;
+    padding: 10px 15px;
+}
+section input[type="submit"]:hover {
+    background-color: darkblue;
+}
+.errores {
+    background-color: #ffe0e0;
+    border: 1px solid red;
+    color: darkred;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+.operaciones button.seleccionada {
+    background-color: rgb(3, 3, 102);
+}
+input:disabled {
+    background-color: #e0e0e0;
+    cursor: not-allowed;
+}
+[hidden] {
+    display: none;
 }
